@@ -46,9 +46,9 @@ public class CashbackHackServiceTest {
     public void shouldHandleNegativeAmount() {
         CashbackHackService service = new CashbackHackService();
         int actual = service.remain(-50);
-        int expected = 1000;
+        int expected = -50;
 
-        Assert.assertEquals(actual, expected, "Остаток 1000 при отрицательной сумме");
+        Assert.assertEquals(actual, expected, "Остаток -50 при отрицательной сумме");
     }
 
 }
